@@ -20,13 +20,13 @@ const Footer = () => {
         src={footerbg}
         alt="Footer background"
         fill
-        className="object-cover md:static hidden"
+        className="bg-cover md:opacity-100 opacity-0"
       />
       <Image
         src={footermobile}
         alt="Footer background"
         fill
-        className="object-cover md:hidden static"
+        className="bg-cover md:opacity-0 opacity-100"
       />
       {/* Dark Overlay */}
       <div className="absolute inset-0 bg-black/70"></div>
